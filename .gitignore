@@ -1,0 +1,30 @@
+# Secrets - never commit these
+*.pem
+*.key
+id_ed25519*
+*_rsa
+*.ovpn
+.env
+.env.*
+secrets/
+vault_pass*
+
+# Ansible Vault-encrypted files are fine to commit (they're encrypted),
+# but plaintext vars files with real secrets are not:
+group_vars/**/vault_plaintext*
+host_vars/**/vault_plaintext*
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+
+# Logs
+*.log
